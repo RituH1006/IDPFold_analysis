@@ -1,0 +1,7 @@
+! Example ambiguous AIR restraints - fill segid as A (IDP), B (partner)
+! Restraint between active residues (IDP) and entire surface of partner (edit as needed)
+
+  assign (segid A and (resid 10 or resid 11 or resid 12 or resid 13 or resid 14 or resid 15 or resid 16 or resid 17 or resid 18 or resid 19 or resid 20 or resid 21 or resid 334 or resid 335 or resid 336 or resid 337 or resid 338 or resid 339 or resid 340 or resid 407 or resid 408 or resid 409 or resid 410 or resid 411 or resid 412 or resid 413 or resid 414))
+         (segid B and (resid 20 or resid 40 or resid 60 or resid 80 or resid 100 or resid 120 or resid 140 or resid 160 or resid 180 or resid 200 or resid 220 or resid 240 or resid 260 or resid 280 or resid 300 or resid 320 or resid 340 or resid 360 or resid 380 or resid 400 or resid 420 or resid 440))
+         3.0 2.0 0.0
+
